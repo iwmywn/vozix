@@ -1,1 +1,1 @@
-npx commitlint@21.2.4 --color false --edit "$1"
+npx commitlint@21.3.0 --color false --edit "$1"

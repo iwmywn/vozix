@@ -2,7 +2,6 @@ allowBuilds:
   "@parcel/watcher": true
   "@swc/core": true
   mongodb-memory-server: true
-  unrs-resolver: true
 
 saveExact: true
 savePrefix: ""
