@@ -92,10 +92,9 @@ export default async function proxy(request: NextRequest) {
 
   if (
     routes.authRoutes.some((route) => pathname.startsWith(route)) ||
-    pathname === "/"
+    pathname === "/" ||
+    (pathname.startsWith("/admin") && !isAdminRole(session.user.role))
   ) {
-    response = redirectTo(routes.DEFAULT_SIGNIN_REDIRECT, nextUrl)
-  } else if (pathname.startsWith("/admin") && !isAdminRole(session.user.role)) {
     response = redirectTo(routes.DEFAULT_SIGNIN_REDIRECT, nextUrl)
   } else {
     response = NextResponse.next()

@@ -2,7 +2,7 @@
 
 import { cacheTag } from "next/cache"
 import { getExtracted } from "next-intl/server"
-import { z } from "zod"
+import * as z from "zod"
 
 import { runDomainMutation } from "@/lib/action-handler"
 import { CategoryEngine } from "@/lib/category-engine"

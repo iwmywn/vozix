@@ -4,7 +4,7 @@ import { cacheTag } from "next/cache"
 import { after } from "next/server"
 import { ObjectId } from "mongodb"
 import { getExtracted } from "next-intl/server"
-import { z } from "zod"
+import * as z from "zod"
 
 import { runDomainMutation } from "@/lib/action-handler"
 import { getTransactionsCollection } from "@/lib/collections"
