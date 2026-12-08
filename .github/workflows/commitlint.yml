@@ -1,9 +1,7 @@
-# Credit to [@Miodec](https://github.com/Miodec)
-
 name: Semantic PR Title
 
 on:
-  pull_request_target:
+  pull_request:
     types:
       - opened
       - edited
@@ -46,7 +44,7 @@ jobs:
             contains your name so that you can be credited in our changelog.
 
       - uses: marocchino/sticky-pull-request-comment@v3
-        if: always() && (steps.lint_pr_title.outputs.error_message != null)
+        if: (success() || failure()) && (github.event.pull_request.head.repo.full_name == github.repository) && (steps.lint_pr_title.outputs.error_message != null)
         with:
           header: pr-title-lint-error
           message: |
@@ -65,7 +63,7 @@ jobs:
             impr(quotes): add english quotes (@username)
             fix(leaderboard): show user rank correctly (@user1, @user2, @user3)
 
-      - if: ${{ steps.lint_pr_title.outputs.error_message == null }}
+      - if: ${{ (github.event.pull_request.head.repo.full_name == github.repository) && (steps.lint_pr_title.outputs.error_message == null) }}
         uses: marocchino/sticky-pull-request-comment@v3
         with:
           header: pr-title-lint-error
