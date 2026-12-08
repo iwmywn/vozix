@@ -1,3 +1,11 @@
+## [26.50.0](https://github.com/iwmywn/vozix/compare/v26.49.0...v26.50.0)
+
+### Nerd stuff
+
+These changes will not be visible to users, but are included for completeness and to credit contributors.
+
+- **chore:** update deps (@iwmywn) ([#38](https://github.com/iwmywn/vozix/pull/38)) ([e1ff2f6](https://github.com/iwmywn/vozix/commit/e1ff2f600b1a608f04049f8c6608f04152beb5bc))
+
 ## [26.49.0](https://github.com/iwmywn/vozix/compare/v26.47.0...v26.49.0)
 
 ### Nerd stuff
