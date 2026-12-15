@@ -1,6 +1,8 @@
 "use client"
 
 import * as React from "react"
+import { DayPicker, getDefaultClassNames } from "@daypicker/react"
+import type { DayButton } from "@daypicker/react"
 import { cn } from "cn"
 import {
   ChevronDownIcon,
@@ -8,8 +10,6 @@ import {
   ChevronRightIcon,
 } from "lucide-react"
 import { useLocale } from "next-intl"
-import { DayPicker, getDefaultClassNames } from "react-day-picker"
-import type { DayButton } from "react-day-picker"
 
 import { Button, buttonVariants } from "@/components/ui/button"
 import { LOCALE_CONFIG } from "@/i18n/config"
